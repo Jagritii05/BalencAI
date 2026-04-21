@@ -1,0 +1,7 @@
+.env
+sheet_structure.json
+google_credentials.json
+utils
+__pycache__
+data
+env
